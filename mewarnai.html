@@ -118,6 +118,8 @@ inp(stars("Sepuluh malam terakhir","Warnai bintang malam ganjil: 21, 23, 25, 27,
 inp(stars("Jejak amal Ramadhanku","Ketuk satu bintang jika hari itu sudah berusaha berbuat baik. Ramadhan 29 atau 30 hari.",1,"amal"),"Kebaikan yang ingin kulanjutkan:","lanjut");
 
 s=sec("Untuk Aba dan Umma","Jadikan buku ini teman bercerita, bukan target. Anak usia 5–8 tahun belum wajib puasa; latih bertahap tanpa paksaan, dan hentikan bila tidak sehat atau membutuhkan makan/minum. Lentera dan bintang hanya alat bantu visual, bukan ibadah khusus atau ukuran pahala.");
+const psb=el("section");psb.style.cssText="display:flex;align-items:center;gap:14px;background:var(--card);color:var(--text);padding:14px 16px;border-radius:16px;border:3px solid var(--gold);margin-top:16px";
+psb.innerHTML=`<img src="./Logo%20TAUD%20SaQu%20Zidna%20Ilma.png" alt="Logo TAUD SaQu Zidna Ilma" style="width:68px;height:68px;border-radius:12px;object-fit:contain;flex:0 0 68px;background:#fff"><div style="font-size:15px;line-height:1.4"><strong>Info PSB:</strong> TAUD SaQu Zidna Ilma membuka pendaftaran santri baru.<br>Info lengkap: <a href="https://wa.me/6285694317315" target="_blank" rel="noopener" style="color:var(--text);font-weight:800;text-decoration:underline">0856-9431-7315 (WhatsApp)</a></div>`;
 
 const tab=v=>{$("col").hidden=v;A.hidden=!v;$("t0").className=v?"":"on";$("t1").className=v?"on":""};$("t0").onclick=()=>tab(false);$("t1").onclick=()=>tab(true);tab(false);
 
